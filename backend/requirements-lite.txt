@@ -1,0 +1,37 @@
+# ==============================================================
+# ToneCraft Lite Requirements (Pure OpenCV + DSP, ZERO PyTorch!)
+# Ideal for GitHub baseline & lightweight CPU laptops (~150 MB).
+# Includes:
+# - FastAPI backend + ToneRouter v2.1 DSP tone analyzer
+# - 7-stage real-time pedalboard audition previewer
+# - Basic OpenCV video six-string TAB extraction & barline detection
+# - Denoised white-paper A4 printable PDF exporter
+# - Pure-audio Guitar Pro (.gp5) transcription (librosa + PyGuitarPro)
+# ==============================================================
+
+# Core Web API
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+python-multipart>=0.0.9
+
+# Basic OpenCV Vision & Printable TAB PDF
+opencv-python-headless>=4.10.0
+Pillow>=10.4.0
+reportlab>=4.2.0
+
+# Audio DSP, ToneRouter & Pure-Audio GP5 Transcription
+numpy>=1.26.0,<2.3.0
+scipy>=1.13.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+librosa>=0.10.2
+soundfile>=0.12.1
+pedalboard>=0.9.16
+ruptures>=1.1.9
+imageio-ffmpeg>=0.5.1
+PyGuitarPro>=0.9.3
+
+# Diagnostic Plots & CLI
+matplotlib>=3.9.0
+rich>=13.7.0

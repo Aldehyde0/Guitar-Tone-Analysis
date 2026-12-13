@@ -1,0 +1,192 @@
+[
+  {
+    "song_key": "20_21. 櫂 - ヨルシカ",
+    "style_id": "01_pop_ballad_clean",
+    "artist_song": "ヨルシカ - 櫂 (Yorushika - Kai)",
+    "expected_primary_family": "clean",
+    "acceptable_families": ["clean", "ambient_fx"],
+    "expected_amp_voicings": ["american_clean", "jazz_solid_state"],
+    "review_summary_zh": "原曲及翻弹评测一致强调排除颗粒失真，以温暖清澈的指弹/分解清音（Fender/透明清音 + 轻混响）呈现细腻木质感与叙事余韵。",
+    "sources": ["youtube.com", "guitarmagazine.jp"]
+  },
+  {
+    "song_key": "01_01_BV1v43b6qEQ9",
+    "style_id": "01_pop_ballad_clean",
+    "artist_song": "周杰伦 - 晴天 (电吉他 Solo 改编)",
+    "expected_primary_family": "clean",
+    "acceptable_families": ["clean", "ambient_fx"],
+    "expected_amp_voicings": ["american_clean", "jazz_solid_state"],
+    "review_summary_zh": "乐评共识为温暖清澈的流行清音（Fender Twin / JC-120 + 轻压缩 + 弹簧混响/微合唱），颗粒均匀带怀旧空气感，绝非重失真。",
+    "sources": ["bilibili.com"]
+  },
+  {
+    "song_key": "01_02_BV1AA41187Gu",
+    "style_id": "01_pop_ballad_clean",
+    "artist_song": "五月天 - 温柔（还你自由版 Solo）",
+    "expected_primary_family": "crunch_rock",
+    "acceptable_families": ["crunch_rock", "lead_solo"],
+    "expected_amp_voicings": ["british_crunch", "british_chime", "modern_high_gain"],
+    "review_summary_zh": "五月天 Live 版《温柔》Solo 评测定位为日系/华语流行摇滚过载主音（现代饱和失真/过载 + 延音空间延时），前半清音铺垫、后半情绪撕裂爆发。",
+    "sources": ["youtube.com", "bilibili.com"]
+  },
+  {
+    "song_key": "BV1u14y1p7qz",
+    "style_id": "02_jrock_anime",
+    "artist_song": "ヨルシカ - ヒッチコック (Hitchcock)",
+    "expected_primary_family": "crunch_rock",
+    "acceptable_families": ["crunch_rock"],
+    "expected_amp_voicings": ["british_chime", "british_crunch", "american_clean"],
+    "review_summary_zh": "n-buna 标志性 Fender Jaguar/Tele + 透明轻过载/英伦清脆 Crunch（BD-2 / OCD / Klon 轻推），节奏切音清晰不糊，中低频利落。",
+    "sources": ["guitarmagazine.jp", "kudoshun.com", "easy-guitar-net.com"]
+  },
+  {
+    "song_key": "BV1X24y1t7oQ",
+    "style_id": "02_jrock_anime",
+    "artist_song": "[Alexandros] - 閃光 (白井パート)",
+    "expected_primary_family": "crunch_rock",
+    "acceptable_families": ["crunch_rock", "high_gain_metal"],
+    "expected_amp_voicings": ["british_crunch", "british_chime", "modern_high_gain"],
+    "review_summary_zh": "白井眞輝以 Marshall 系音箱为基底搭配 OD-1/DS-1W 过载失真，强调高速疾走 Riff 下的中频轮廓与颗粒感，前奏短暂清音切入高能摇滚。",
+    "sources": ["guitarmagazine.jp", "guitarkizaihikaku.com"]
+  },
+  {
+    "song_key": "02_01_BV1YT411C7ik",
+    "style_id": "02_jrock_anime",
+    "artist_song": "結束バンド - 星座になれたら (版1)",
+    "expected_primary_family": "crunch_rock",
+    "acceptable_families": ["crunch_rock", "lead_solo"],
+    "expected_amp_voicings": ["british_chime", "british_crunch"],
+    "review_summary_zh": "孤独摇滚器材评测指出核心为 Marshall 系 Crunch + BOSS BD-2 / RAT 过载（开场带 Wah 哇音，尾段滑棒 Solo 加延音混响），绝非 80s 合唱清音。",
+    "sources": ["note.com", "guitarkizaihikaku.com"]
+  },
+  {
+    "song_key": "02_02_BV1JR4y1D7wy",
+    "style_id": "02_jrock_anime",
+    "artist_song": "結束バンド - 星座になれたら (版2)",
+    "expected_primary_family": "crunch_rock",
+    "acceptable_families": ["crunch_rock", "lead_solo"],
+    "expected_amp_voicings": ["british_chime", "british_crunch"],
+    "review_summary_zh": "与版 1 一致，日系双吉他摇滚 Crunch / 过载主音（Marshall + BD-2），中频饱满突出、具备疾走感。",
+    "sources": ["note.com", "guitarkizaihikaku.com"]
+  },
+  {
+    "song_key": "03_01_BV1zP411S74e",
+    "style_id": "03_classic_rock_solo",
+    "artist_song": "Beyond - 海阔天空 (03版尾奏 SOLO)",
+    "expected_primary_family": "lead_solo",
+    "acceptable_families": ["lead_solo", "crunch_rock"],
+    "expected_amp_voicings": ["british_crunch"],
+    "review_summary_zh": "黄贯中标志性 80-90 年代体育馆硬摇滚 Solo：Marshall Plexi/JCM800 + TS9/SD-1 推前级，中高频穿透力强、饱满推弦延音搭配大厅混响与适度磁带延迟。",
+    "sources": ["bilibili.com", "tan8.com"]
+  },
+  {
+    "song_key": "03_02_BV1FE421T7Pf",
+    "style_id": "03_classic_rock_solo",
+    "artist_song": "Guns N' Roses - Sweet Child o' Mine (SOLO)",
+    "expected_primary_family": "lead_solo",
+    "acceptable_families": ["lead_solo", "crunch_rock"],
+    "expected_amp_voicings": ["british_crunch"],
+    "review_summary_zh": "Slash 经典 Les Paul + 改装 Marshall SIR #36（JCM800）+ 推子，前半标志性琴颈歌唱感主音、后半硬摇滚高饱和 Solo，带顺滑液态延音与适度模拟延迟。",
+    "sources": ["ultimate-guitar.com", "sweetwater.com"]
+  },
+  {
+    "song_key": "04_01_BV1At421a7ZY",
+    "style_id": "04_funk_citypop",
+    "artist_song": "Daft Punk - Get Lucky (Martin Miller Solo)",
+    "expected_primary_family": "crunch_rock",
+    "acceptable_families": ["clean", "crunch_rock", "lead_solo"],
+    "expected_amp_voicings": ["american_clean", "british_chime", "british_crunch"],
+    "review_summary_zh": "Nile Rodgers 原曲为极净 Strat 压缩清音切音，本视频为 Martin Miller Fusion Solo 改编版（清音 Funk 切音引入后转入中增益融合过载/歌唱感 Solo）。",
+    "sources": ["musicradar.com", "premierguitar.com", "tone-twin.com"]
+  },
+  {
+    "song_key": "04_02_BV1S24y1y7u5",
+    "style_id": "04_funk_citypop",
+    "artist_song": "Funk 吉他 Solo (标准律动)",
+    "expected_primary_family": "clean",
+    "acceptable_families": ["clean"],
+    "expected_amp_voicings": ["american_clean"],
+    "review_summary_zh": "标准 Funk 吉他律动与 Solo：高动态清脆单线圈清音 + 紧凑压缩，突出 16 分音符扫弦与切音瞬态，零重失真。",
+    "sources": ["musicradar.com", "tone-twin.com"]
+  },
+  {
+    "song_key": "05_01_BV1SR4y1Z7Zi",
+    "style_id": "05_blues_neosoul",
+    "artist_song": "John Mayer - Slow Dancing In A Burning Room",
+    "expected_primary_family": "clean",
+    "acceptable_families": ["clean", "crunch_rock"],
+    "expected_amp_voicings": ["american_clean"],
+    "review_summary_zh": "吉他评测界公认标杆：Strat 琴颈/4 档单线圈 + Dumble/Two-Rock 玻璃感清音至临界破音（Edge of Breakup），配透明过载（Klon/TS10）与温润混响，不是重压缩 Funk。",
+    "sources": ["tonelify.com", "toneadapt.com", "bosstoneexchange.com"]
+  },
+  {
+    "song_key": "05_02_BV1nSLQ6REQ9",
+    "style_id": "05_blues_neosoul",
+    "artist_song": "Toshiki Soejima - Life is Better (Neo-Soul)",
+    "expected_primary_family": "clean",
+    "acceptable_families": ["clean", "ambient_fx"],
+    "expected_amp_voicings": ["american_clean", "jazz_solid_state"],
+    "review_summary_zh": "日本 Neo-Soul 代表吉他手：半空心/P90 温暖厚实琴颈清音 + 极轻低增益润色与压缩、温润空间混响，全程温暖克制，绝非高增益金属/奶油 Solo。",
+    "sources": ["toshiki-soejima.com", "note.com", "equipboard.com"]
+  },
+  {
+    "song_key": "06_01_BV1Zx4y1b7q4",
+    "style_id": "06_classic_rock_punk",
+    "artist_song": "AC/DC - Back In Black",
+    "expected_primary_family": "crunch_rock",
+    "acceptable_families": ["crunch_rock"],
+    "expected_amp_voicings": ["british_crunch"],
+    "review_summary_zh": "摇滚史教科书级干爽英伦 Crunch：Gibson SG 琴桥双线圈直插开大的 Marshall Plexi/JTM45，零合唱零花哨效果器，依靠拨弦动态与电子管中频过载。",
+    "sources": ["sweetwater.com"]
+  },
+  {
+    "song_key": "06_02_BV1ty411q7yi",
+    "style_id": "06_classic_rock_punk",
+    "artist_song": "Nirvana - Smells Like Teen Spirit",
+    "expected_primary_family": "high_gain_metal",
+    "acceptable_families": ["high_gain_metal", "crunch_rock"],
+    "expected_amp_voicings": ["modern_high_gain", "british_crunch", "fuzz_stack"],
+    "review_summary_zh": "经典静动反差 Grunge 架构：主歌清音 + EHX Small Clone 合唱，副歌踩下 BOSS DS-1 / Mesa 前级爆发高饱和失真音墙（主占比为高失真副歌）。",
+    "sources": ["tonelify.com", "gearnews.com", "tonemirror.so"]
+  },
+  {
+    "song_key": "07_01_BV1JBrgBaEEE",
+    "style_id": "07_modern_metal",
+    "artist_song": "Linkin Park - Numb",
+    "expected_primary_family": "high_gain_metal",
+    "acceptable_families": ["high_gain_metal"],
+    "expected_amp_voicings": ["modern_high_gain"],
+    "review_summary_zh": "Brad Delson 标志性 Drop C# 现代新金属音墙：双线圈直进 Mesa Dual Rectifier 现代紧实高增益，副歌厚实强力和弦铺底，间奏短暂清音/合成器过渡。",
+    "sources": ["youtube.com"]
+  },
+  {
+    "song_key": "07_02_BV1p4411n7sd",
+    "style_id": "07_modern_metal",
+    "artist_song": "Metallica - Master Of Puppets (SOLO教学)",
+    "expected_primary_family": "high_gain_metal",
+    "acceptable_families": ["high_gain_metal", "lead_solo"],
+    "expected_amp_voicings": ["modern_high_gain", "british_crunch"],
+    "review_summary_zh": "激流金属标杆：高输出双线圈 + TS 推子切低频 + Mesa Mark IIC+ 紧实挖中频高增益失真，本视频为慢速分解 Solo 教学（含高把位 Solo 主音与重金属 Riff）。",
+    "sources": ["musicteacher.com", "tonedb.co", "riff.quest"]
+  },
+  {
+    "song_key": "08_01_BV1w1wczbEGz",
+    "style_id": "08_ambient_postrock",
+    "artist_song": "kurayamisaka - ハイウェイ (盯鞋/Shoegaze)",
+    "expected_primary_family": "ambient_fx",
+    "acceptable_families": ["ambient_fx", "high_gain_metal", "crunch_rock"],
+    "expected_amp_voicings": ["fuzz_stack", "british_chime", "american_clean"],
+    "review_summary_zh": "日系独立盯鞋摇滚（Shoegaze）：Jazzmaster 单线圈过载/Fuzz 失真串联大空间湿润混响与轻微调制，呈现雾气包裹的轰鸣音墙与清亮和弦轮廓。",
+    "sources": ["kogamusic.net", "note.com", "gakkikaitori.co.jp"]
+  },
+  {
+    "song_key": "08_02_BV1cckcYnExd",
+    "style_id": "08_ambient_postrock",
+    "artist_song": "toe - メトロノーム (数学摇滚/后摇)",
+    "expected_primary_family": "clean",
+    "acceptable_families": ["clean", "ambient_fx"],
+    "expected_amp_voicings": ["american_clean", "jazz_solid_state"],
+    "review_summary_zh": "日本数学摇滚/后摇代表 toe：极度纯净通透的 Fender/Jazzmaster 原声感清音（极少或零失真）搭配模拟延迟与立体空间混响，凸显精密分解和弦律动。",
+    "sources": ["guitarmagazine.jp", "guitarkizaihikaku.com"]
+  }
+]

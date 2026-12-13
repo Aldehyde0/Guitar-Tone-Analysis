@@ -1,0 +1,20 @@
+# ==============================================================
+# ToneCraft Pro AI Add-ons (Optional — GPU / CUDA Recommended)
+# Install AFTER requirements-lite.txt only if you want:
+# 1. SOTA 6-stem BS-RoFormer / Demucs source separation
+# 2. Local Qwen2.5-VL-3B video TAB-to-GP5 multimodal OMR
+# ==============================================================
+
+# Note: Install PyTorch CUDA separately from https://pytorch.org/get-started/locally/
+# e.g. pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu124
+
+audio-separator>=0.40.0
+onnxruntime>=1.19.0
+audioread>=3.0.1
+demucs>=4.0.1
+
+# Optional Local VLM (Qwen2.5-VL-3B-Instruct 4-bit NF4)
+transformers>=4.49.0
+accelerate>=1.2.0
+bitsandbytes>=0.45.0
+qwen-vl-utils>=0.0.8

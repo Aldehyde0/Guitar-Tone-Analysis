@@ -1,0 +1,19 @@
+{
+  "target_type": "5_tone_families_from_8_styles",
+  "n_samples": 512,
+  "n_unique_songs": 38,
+  "n_styles": 8,
+  "n_families": 5,
+  "cv_folds": 5,
+  "window_oof_top1_acc": 0.8223,
+  "window_oof_top2_acc": 0.9668,
+  "window_oof_macro_f1": 0.4356,
+  "real_song_majority_acc": 0.9211,
+  "per_family_f1": {
+    "ambient_fx": 0.694,
+    "clean": 0.569,
+    "crunch_rock": 0.915,
+    "high_gain_metal": 0.0,
+    "lead_solo": 0.0
+  }
+}

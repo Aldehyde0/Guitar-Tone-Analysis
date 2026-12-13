@@ -1,0 +1,68 @@
+# ================================
+# ToneCraft — GitHub .gitignore
+# Keeps repo ultra-light (< 12 MB) by excluding large AI weights,
+# build artifacts, virtualenvs, and copyrighted user media files.
+# ================================
+
+# --- Python & Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+backend/.venv/
+.venv/
+venv/
+
+# --- Node / Frontend / Tauri Build Artifacts ---
+frontend/node_modules/
+frontend/dist/
+frontend/src-tauri/target/
+*.exe
+*.msi
+*.dmg
+*.AppImage
+
+# --- Large AI Model Weights (download separately on demand) ---
+backend/data/models/audio_separator/
+backend/data/models/Qwen2.5-VL-3B-Instruct/
+backend/data/models/hf_cache/
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.gguf
+
+# --- User Runtime Caches, Analysis Outputs & Private State ---
+backend/data/cache/
+backend/data/outputs/
+backend/data/uploads/
+backend/data/samples/
+backend/data/user_favorites.json
+backend/data/user_presets.json
+backend/eval/results/
+backend/eval/assets/
+backend/eval/sim_dataset/
+backend/eval/reports/
+backend/eval/*.wav
+backend/eval/*.png
+
+# --- Local Test Videos / Audio (avoid copyrighted MP4/MP3 in Git) ---
+test/
+*.mp4
+*.mkv
+*.mov
+*.mp3
+*.flac
+*.m4a
+# Explicitly keep the 6 small studio Telecaster DI audition clips (~4.3 MB total)
+!backend/data/di_clips/*.wav
+
+# --- OS & IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

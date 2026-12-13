@@ -1,0 +1,106 @@
+/* Hallmark · genre: atmospheric · macrostructure: Workbench · theme: Night Foundry (Restrained) · nav: N9 · footer: Ft2
+ * Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5
+ */
+
+:root {
+  /* Restrained Night Foundry Palette: calm matte studio surfaces + single disciplined warm amber accent */
+  --color-paper: oklch(14% 0.006 258);
+  --color-paper-2: oklch(18.2% 0.007 258);
+  --color-paper-3: oklch(22.4% 0.008 258);
+  --color-paper-4: oklch(27% 0.009 258);
+  --color-border: oklch(29% 0.008 258);
+  --color-border-strong: oklch(38% 0.010 258);
+
+  --color-ink: oklch(94% 0.005 85);
+  --color-ink-secondary: oklch(76% 0.007 255);
+  --color-ink-muted: oklch(57% 0.008 255);
+
+  /* Single primary accent — reserved strictly for Play CTA, active playhead, active selection & active knob sweep */
+  --color-accent: oklch(73% 0.145 58);
+  --color-accent-hover: oklch(78% 0.15 58);
+  --color-accent-dim: oklch(73% 0.145 58 / 0.13);
+  --color-accent-ink: oklch(14% 0.008 58);
+
+  --color-wave-idle: oklch(46% 0.010 255);
+  --color-tab-paper: oklch(96.5% 0.002 90);
+
+  /* Strict 2-state hardware LEDs: ON = green, OFF = muted gray */
+  --color-led-on: oklch(70% 0.15 148);
+  --color-led-off: oklch(35% 0.008 258);
+  --color-danger: oklch(62% 0.18 25);
+
+  /* Monochrome low-saturation segment shades (luminance-only differentiation; selected uses --color-accent) */
+  --seg-0: oklch(54% 0.025 255);
+  --seg-1: oklch(62% 0.025 255);
+  --seg-2: oklch(48% 0.025 255);
+  --seg-3: oklch(58% 0.025 255);
+  --seg-4: oklch(51% 0.025 255);
+  --seg-5: oklch(65% 0.025 255);
+
+  /* Typography */
+  --font-display: "PingFang SC", "Microsoft YaHei UI", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-body: "PingFang SC", "Microsoft YaHei UI", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", "Consolas", ui-monospace, monospace;
+
+  /* Spacing scale (4pt) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radii & Subtle Elevation (no blooms, no heavy glows) */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+  --shadow-card: 0 4px 18px oklch(6% 0.006 258 / 0.35);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-style: normal;
+  margin: 0;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+  color: inherit;
+}
+
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}

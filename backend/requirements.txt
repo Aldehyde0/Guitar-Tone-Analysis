@@ -1,0 +1,20 @@
+# Core Audio AI & DSP (Phase 1)
+# PyTorch CUDA is installed separately via PyTorch CUDA wheel index
+demucs>=4.0.1
+librosa>=0.10.2
+scipy>=1.13.0
+numpy>=1.26.0,<2.3.0
+soundfile>=0.12.1
+pedalboard>=0.9.16
+ruptures>=1.1.9
+imageio-ffmpeg>=0.5.1
+
+# Visualization & CLI
+matplotlib>=3.9.0
+rich>=13.7.0
+
+# API & Schemas (Phase 1/2 ready)
+pydantic>=2.7.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
