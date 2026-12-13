@@ -1,0 +1,94 @@
+name: Build & Publish ToneCraft Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g. v0.4.0)"
+        required: false
+        default: "v0.4.0"
+
+permissions:
+  contents: write
+
+jobs:
+  release-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Use default crates.io registry on CI runner
+        shell: pwsh
+        run: |
+          Remove-Item -Force "frontend/src-tauri/.cargo/config.toml" -ErrorAction SilentlyContinue
+
+      - name: Install frontend dependencies
+        shell: pwsh
+        working-directory: frontend
+        run: npm ci
+
+      - name: Build standalone ToneCraft.exe (Tauri 2)
+        shell: pwsh
+        working-directory: frontend
+        run: npx tauri build --no-bundle
+
+      - name: Assemble ToneCraft Lite release package
+        shell: pwsh
+        run: |
+          $tag = if ("${{ github.ref_type }}" -eq "tag") { "${{ github.ref_name }}" } else { "${{ inputs.tag }}" }
+          if (-not $tag) { $tag = "v0.4.0" }
+          New-Item -ItemType Directory -Force -Path "release_assets/ToneCraft-Lite" | Out-Null
+
+          # 1. Standalone desktop executable
+          Copy-Item "frontend/src-tauri/target/release/tonecraft.exe" "release_assets/ToneCraft.exe" -Force
+          Copy-Item "frontend/src-tauri/target/release/tonecraft.exe" "release_assets/ToneCraft-Lite/ToneCraft.exe" -Force
+
+          # 2. Lite OpenCV + DSP backend (zero PyTorch/VLM bloat)
+          Copy-Item "backend" "release_assets/ToneCraft-Lite/backend" -Recurse -Force
+          Remove-Item "release_assets/ToneCraft-Lite/backend/eval" -Recurse -Force -ErrorAction SilentlyContinue
+          Remove-Item "release_assets/ToneCraft-Lite/backend/tests" -Recurse -Force -ErrorAction SilentlyContinue
+          Copy-Item "install_ai_addons.cmd" "release_assets/ToneCraft-Lite/install_ai_addons.cmd" -Force
+          Copy-Item "README.md" "release_assets/ToneCraft-Lite/README.md" -Force
+
+          # 3. Compress ready-to-run Lite bundle
+          $zipPath = "release_assets/ToneCraft-Lite-$tag-win64.zip"
+          Compress-Archive -Path "release_assets/ToneCraft-Lite/*" -DestinationPath $zipPath -Force
+
+          Write-Output "RELEASE_TAG=$tag" >> $env:GITHUB_ENV
+          Write-Output "RELEASE_ZIP=$zipPath" >> $env:GITHUB_ENV
+
+      - name: Publish GitHub Release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          $lines = @(
+            "## ToneCraft $env:RELEASE_TAG — Lite Release (Windows x64)",
+            "",
+            "### 包含附件",
+            "- **ToneCraft-Lite-$env:RELEASE_TAG-win64.zip**：免编译轻量包（含独立 ToneCraft.exe + 基础 OpenCV/DSP 后端 + install_ai_addons.cmd 一键 AI 扩展脚本）。",
+            "- **ToneCraft.exe**：独立桌面端可执行文件（Tauri 2 + 嵌入式 React 前端，约 3.1 MB）。",
+            "",
+            "### 快速使用",
+            "1. 解压 ToneCraft-Lite-$env:RELEASE_TAG-win64.zip。",
+            "2. 在 backend 目录安装基础轻量依赖：pip install -r requirements-lite.txt（仅基础 OpenCV + DSP，零 PyTorch）。",
+            "3. 直接双击 ToneCraft.exe 启动桌面工作台。",
+            "4. 如需升级 BS-RoFormer 6 轨高精分轨或本地 Qwen2.5-VL-3B 谱面转 GP5，双击 install_ai_addons.cmd 按提示一键安装。"
+          )
+          $lines -join "`n" | Set-Content -Encoding utf8 "release_assets/RELEASE_NOTES.md"
+          gh release create "$env:RELEASE_TAG" `
+            "release_assets/ToneCraft.exe" `
+            "$env:RELEASE_ZIP" `
+            --title "ToneCraft $env:RELEASE_TAG (Lite Desktop + AI Addon Installer)" `
+            --notes-file "release_assets/RELEASE_NOTES.md"
